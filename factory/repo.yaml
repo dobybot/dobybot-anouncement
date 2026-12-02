@@ -1,0 +1,5 @@
+# ข้อมูลของ repo นี้ที่เครื่องมือของ dobybot-factory อ่าน
+# tier บอกว่า AI ทำอะไรได้เองแค่ไหน และเป้าระดับ deploy ของ repo นี้
+# ดู docs/draft/factory/deploy-guide.md ใน dobybot-factory
+# หน้าประกาศที่ทีม Support ทำ ลูกค้าเห็นทุกครั้งที่ deploy ต้องมีคนตรวจรับก่อนขึ้น prod ตาม ADR #102
+tier: partner
